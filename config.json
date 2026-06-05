@@ -1,0 +1,94 @@
+{
+  "whatsappAccount": {
+    "sessionName": "AuraBot",
+    "notes": "Le bot se connecte via QR Code WhatsApp au premier démarrage. La session est sauvegardée automatiquement."
+  },
+  "port": 3000,
+  "antiInbox": false,
+  "language": "en",
+  "nickNameBot": "🌟 Aura Bot ✨",
+  "botName": "Aura Bot",
+  "prefix": "/",
+  "allowAdminNoPrefix": true,
+  "adminOnly": {
+    "enable": false,
+    "ignoreCommand": []
+  },
+  "creatorOnly": {
+    "enable": false,
+    "ignoreCommand": []
+  },
+  "premiumOnly": {
+    "enable": false,
+    "ignoreCommand": [
+      "account"
+    ]
+  },
+  "autogit": {
+    "enable": false,
+    "GITHUB_TOKEN": "your_github_token",
+    "owner": "your_github_username",
+    "repo": "your_fork_name",
+    "branch": "main",
+    "interval": 60,
+    "notes": "AutoGit push interval in seconds"
+  },
+  "adminBot": [],
+  "creator": [
+    "2250500525480"
+  ],
+  "ownerName": "H$Λ",
+  "ownerNumber": "2250500525480",
+  "ownerLink": "https://wa.me/2250500525480",
+  "reactBy": {
+    "delete": ["😡", "🤬", "😾", "😠"],
+    "kick": ["🦶", "👟", "🥿"]
+  },
+  "whiteListMode": {
+    "enable": false,
+    "whiteListIds": [],
+    "notes": "If enabled, only users in whiteListIds can use the bot"
+  },
+  "whiteListModeGroup": {
+    "enable": false,
+    "whiteListGroupIds": [],
+    "notes": "If enabled, only groups in whiteListGroupIds can use the bot"
+  },
+  "database": {
+    "type": "sqlite",
+    "uriMongodb": "",
+    "autoSyncWhenStart": false,
+    "notes": "Type: 'sqlite' or 'mongodb'"
+  },
+  "timeZone": "Africa/Abidjan",
+  "dashBoard": {
+    "enable": true,
+    "expireVerifyCode": 300000,
+    "port": 5000
+  },
+  "autoRestart": {
+    "time": null
+  },
+  "autoUptime": {
+    "enable": false,
+    "timeInterval": 180,
+    "url": ""
+  },
+  "logEvents": {
+    "disableAll": false,
+    "message": true,
+    "message_reaction": true,
+    "message_unsend": true,
+    "message_reply": true,
+    "event": true
+  },
+  "hideNotiMessage": {
+    "commandNotFound": false,
+    "adminOnly": false,
+    "groupBanned": false,
+    "userBanned": false,
+    "needRoleToUseCmd": false,
+    "needRoleToUseCmdOnReply": false,
+    "needRoleToUseCmdOnReaction": false
+  }
+}

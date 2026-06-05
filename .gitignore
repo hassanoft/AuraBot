@@ -1,0 +1,7 @@
+node_modules/
+.wa_session/
+*.sqlite
+core/database/data/
+*.log
+.env
+ncstate*.json
